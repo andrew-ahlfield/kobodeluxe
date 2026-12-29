@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kobo Deluxe: Free Arcade Shooter for Windows, macOS, and Linux</title>
+<meta name="description" content="Fifty stages of maze-shaped bases to blow apart while their ships hunt you down. Download Kobo Deluxe free for Windows, macOS, and Linux.">
+<link rel="canonical" href="https://andrew-ahlfield.github.io/kobodeluxe/">
+<link rel="alternate" type="text/markdown" href="https://andrew-ahlfield.github.io/kobodeluxe/index.md">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#04060d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kobo Deluxe">
+<meta property="og:title" content="Kobo Deluxe: free arcade shooter">
+<meta property="og:description" content="Fifty stages of maze-shaped bases to blow apart while their ships hunt you down. Windows, macOS, and Linux.">
+<meta property="og:url" content="https://andrew-ahlfield.github.io/kobodeluxe/">
+<meta property="og:image" content="https://andrew-ahlfield.github.io/kobodeluxe/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "SoftwareApplication"],
+  "name": "Kobo Deluxe",
+  "url": "https://andrew-ahlfield.github.io/kobodeluxe/",
+  "image": "https://andrew-ahlfield.github.io/kobodeluxe/og.jpg",
+  "description": "A fast arcade shooter with fifty stages of maze-shaped bases to destroy. An enhanced port of the 1995 game XKobo.",
+  "genre": "Arcade shooter",
+  "gamePlatform": ["Windows", "macOS", "Linux"],
+  "operatingSystem": "Windows 10 or later, macOS 11 or later, Debian 13 or later, Ubuntu 24.04 or later",
+  "applicationCategory": "GameApplication",
+  "softwareVersion": "0.6.1",
+  "playMode": "SinglePlayer",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "license": "https://github.com/andrew-ahlfield/kobodeluxe/blob/master/COPYING",
+  "downloadUrl": "https://github.com/andrew-ahlfield/kobodeluxe/releases/latest",
+  "creator": [
+    { "@type": "Person", "name": "Akira Higuchi" },
+    { "@type": "Person", "name": "David Olofson" }
+  ],
+  "maintainer": { "@type": "Organization", "name": "Exagrow Studios", "url": "https://studios.exagrow.com" }
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="pitch">
+    <h1><img src="logo.png" width="415" height="124" alt="Kobo"><img src="deluxe.png" width="278" height="14" alt="Deluxe"></h1>
+    <p class="lead">Fifty stages of maze-shaped bases to blow apart while their ships hunt you down.</p>
+    <p class="get"><a class="button" id="get" href="#download">Download free</a></p>
+    <p class="fine" id="get-note">For Windows, macOS, and Linux. Free and open source.</p>
+  </div>
+  <figure>
+    <video id="clip" width="960" height="720" poster="play.jpg" muted loop playsinline preload="metadata" aria-label="Kobo Deluxe in play: the ship flies up to a base of green pipes, shoots out its core, and the whole base burns away. A second base follows, and the stage is clear.">
+      <source src="play.mp4" type="video/mp4">
+    </video>
+    <button type="button" id="pause" hidden>Pause</button>
+  </figure>
+</header>
+
+<main>
+<section id="download">
+  <h2>Download</h2>
+  <div class="cards">
+    <article id="windows">
+      <h3>Windows</h3>
+      <p>Windows 10 or 11, 64-bit</p>
+      <p><a class="button" href="https://github.com/andrew-ahlfield/kobodeluxe/releases/download/v0.6.1/KoboDeluxe-0.6.1-windows-x64.exe">Get the installer</a></p>
+      <p class="fine">Version 0.6.1, 5.6 MB</p>
+      <h4>If Windows warns you</h4>
+      <p>The installer isn’t code signed, so a blue “Windows protected your PC” box may appear.</p>
+      <ol>
+        <li>Choose <b>More info</b>.</li>
+        <li>Choose <b>Run anyway</b>.</li>
+      </ol>
+    </article>
+    <article id="macos">
+      <h3>macOS</h3>
+      <p>macOS 11 or later, Apple silicon or Intel</p>
+      <p><a class="button" href="https://github.com/andrew-ahlfield/kobodeluxe/releases/download/v0.6.0/KoboDeluxe-0.6.0-macos-universal.dmg">Get the disk image</a></p>
+      <p class="fine">Version 0.6.0, 6.1 MB. The Mac build of 0.6.1, which improves gamepads, isn’t out yet.</p>
+      <h4>The first time you open it</h4>
+      <p>The app isn’t signed with an Apple Developer ID, so macOS blocks it once.</p>
+      <ol>
+        <li>Drag Kobo Deluxe onto Applications and open it.</li>
+        <li>When macOS says it couldn’t verify the app, choose <b>Done</b>.</li>
+        <li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, and choose <b>Open Anyway</b>.</li>
+      </ol>
+      <details>
+        <summary>Or use Terminal</summary>
+        <pre><code>xattr -dr com.apple.quarantine /Applications/KoboDeluxe.app</code></pre>
+      </details>
+    </article>
+    <article id="linux">
+      <h3>Linux</h3>
+      <p>Debian 13, Ubuntu 24.04, or later, amd64</p>
+      <p><a class="button" href="https://github.com/andrew-ahlfield/kobodeluxe/releases/download/v0.6.1/KoboDeluxe-0.6.1-linux-amd64.deb">Get the .deb</a></p>
+      <p class="fine">Version 0.6.1, 1.7 MB</p>
+      <h4>To install it</h4>
+      <p>In the folder you downloaded it to:</p>
+      <pre><code>sudo apt install ./KoboDeluxe-0.6.1-linux-amd64.deb</code></pre>
+      <p>It appears in your menu as Kobo Deluxe. On anything else, <a href="https://github.com/andrew-ahlfield/kobodeluxe#building-on-linux">build it from source</a>.</p>
+    </article>
+  </div>
+  <p class="fine"><a href="https://github.com/andrew-ahlfield/kobodeluxe/releases">Every version, what changed in each, and checksums</a></p>
+</section>
+
+<section id="play">
+  <h2>How to play</h2>
+  <p>Destroy every base to clear the stage. Each one is a maze of pipes around a core: shoot the core and the whole base goes up. The radar on the right shows where the bases are.</p>
+  <p>Your ship never stops moving, and it fires ahead and behind at the same time.</p>
+  <div class="tables">
+    <table>
+      <caption>Keyboard</caption>
+      <tr><th scope="row">Steer</th><td>Arrow keys, two at once for diagonals, or the number pad</td></tr>
+      <tr><th scope="row">Fire</th><td><kbd>Ctrl</kbd> or <kbd>Shift</kbd>, held down</td></tr>
+      <tr><th scope="row">Pause</th><td><kbd>P</kbd> or <kbd>Space</kbd></td></tr>
+      <tr><th scope="row">Menu</th><td><kbd>Esc</kbd></td></tr>
+      <tr><th scope="row">Select</th><td><kbd>Enter</kbd> or <kbd>Space</kbd></td></tr>
+    </table>
+    <table>
+      <caption>Gamepad <span>(version 0.6.1)</span></caption>
+      <tr><th scope="row">Steer</th><td>D-pad or left stick</td></tr>
+      <tr><th scope="row">Fire</th><td>Any face button, shoulder button, or trigger</td></tr>
+      <tr><th scope="row">Pause</th><td>Start</td></tr>
+      <tr><th scope="row">Menu</th><td>Back, View, Select, or Share</td></tr>
+      <tr><th scope="row">In menus</th><td>A selects, B goes back</td></tr>
+    </table>
+  </div>
+  <p class="fine">You can also steer with a mouse. Turn it on in the options.</p>
+</section>
+
+<section id="skill">
+  <h2>Classic, and four other ways to play</h2>
+  <p><b>Classic</b> is the 1995 game, rules and all: one hit destroys your ship, and your guns never overheat. The high score table counts only Classic games.</p>
+  <p>The other four levels give your ship a health bar and guns that overheat if you never let go of the trigger. Destroying a core or clearing a stage repairs some of the damage.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Skill levels">
+  <table class="levels">
+    <thead><tr><th scope="col">Level</th><th scope="col">Ships</th><th scope="col">Health</th><th scope="col">Speed</th><th scope="col">Bonus ships</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Classic</th><td>5</td><td>One hit</td><td>Original</td><td>At 2,000 points, then every 3,000</td></tr>
+      <tr><th scope="row">Newbie</th><td>5</td><td>100</td><td>Slower</td><td>At 5,000 points, then every 7,000</td></tr>
+      <tr><th scope="row">Gamer</th><td>5</td><td>60</td><td>Original</td><td>Every 8,000 points</td></tr>
+      <tr><th scope="row">Elite</th><td>4</td><td>50</td><td>Faster</td><td>Every 10,000 points</td></tr>
+      <tr><th scope="row">God</th><td>3</td><td>40</td><td>Fastest</td><td>Every 10,000 points</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="story">
+  <h2>Thirty years of Kobo</h2>
+  <p><b>Akira Higuchi</b> wrote XKobo for Unix workstations in 1995. <b>David Olofson</b> turned it into Kobo Deluxe, with new graphics, sound effects, music, and the extra skill levels. Masanao Izumo and many others contributed along the way.</p>
+  <p>Its last release came in December 2007. The builds were made for Windows XP, and in time the source stopped compiling. In 2026 <a href="https://studios.exagrow.com/kobo-deluxe">Exagrow Studios</a> brought it back, with an installer for each of today’s systems and support for modern gamepads. The game underneath is still theirs.</p>
+</section>
+
+<section id="source">
+  <h2>Take it apart</h2>
+  <p>Kobo Deluxe is free software under the <a href="https://github.com/andrew-ahlfield/kobodeluxe/blob/master/COPYING">GNU General Public License, version 2</a>. Play it, share it, and change it.</p>
+  <ul>
+    <li><a href="https://github.com/andrew-ahlfield/kobodeluxe">Source code and build instructions</a></li>
+    <li><a href="https://github.com/andrew-ahlfield/kobodeluxe/releases">Releases and changelog</a></li>
+    <li><a href="https://github.com/olofson/kobodeluxe">David Olofson’s original repository</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>Created by Akira Higuchi and David Olofson. Kept playable by <a href="https://studios.exagrow.com/">Exagrow Studios</a>. <a href="index.md">Read this page as text</a>.</p>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
