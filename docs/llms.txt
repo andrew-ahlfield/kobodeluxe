@@ -1,6 +1,6 @@
 # Kobo Deluxe
 
-> A fast arcade shooter, free and open source, for Windows, macOS, and Linux. Fifty stages of maze-shaped bases to blow apart while their ships hunt you down. An enhanced port of the 1995 game XKobo.
+> A fast arcade shooter, free and open source, for Windows, macOS, and Linux. Dodge enemies and projectiles to erode base defenses and expose their cores for destruction. An enhanced port of the 1995 game XKobo.
 
 Created by Akira Higuchi (XKobo) and David Olofson (Kobo Deluxe). Kept playable by [Exagrow Studios](https://studios.exagrow.com/).
 
@@ -12,7 +12,7 @@ Created by Akira Higuchi (XKobo) and David Olofson (Kobo Deluxe). Kept playable 
 | macOS 11 or later, Apple silicon or Intel | 0.6.0 | [Disk image](https://github.com/andrew-ahlfield/kobodeluxe/releases/download/v0.6.0/KoboDeluxe-0.6.0-macos-universal.dmg) |
 | Debian 13, Ubuntu 24.04, or later, amd64 | 0.6.1 | [.deb package](https://github.com/andrew-ahlfield/kobodeluxe/releases/download/v0.6.1/KoboDeluxe-0.6.1-linux-amd64.deb) |
 
-[Every version, what changed in each, and checksums](https://github.com/andrew-ahlfield/kobodeluxe/releases)
+[Full changelog](https://github.com/andrew-ahlfield/kobodeluxe/releases)
 
 ### Getting past the security warnings
 
