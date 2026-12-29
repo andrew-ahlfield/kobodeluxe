@@ -53,6 +53,20 @@ pre-releases and never show there.
 Release titles follow the owner's other repos: `vX.Y.Z: <what's new, in
 a few words>`.
 
+## The website
+
+`docs/` is https://andrew-ahlfield.github.io/kobodeluxe/, served by GitHub
+Pages from `master`: pushing there publishes it. Plain files, no build. The
+Pages setting itself is declared in OpenTofu, in `iac-exagrow`.
+
+**After publishing a release, update the site.** The version, file size and
+download link of each platform are in `docs/index.html` (the cards, and
+`softwareVersion` in the structured data) and `docs/index.md`; copy
+`index.md` over `llms.txt`. The cards are separate because the platforms can
+be on different versions: the Mac card stays on 0.6.0 until a later disk
+image is released. `docs/play.mp4` is the real game, recorded at Classic,
+stage 1, and steered by a script.
+
 ## Building the macOS release
 
 ```bash

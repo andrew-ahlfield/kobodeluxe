@@ -1,3 +1,7 @@
+**[Download and play Kobo Deluxe](https://andrew-ahlfield.github.io/kobodeluxe/)** on
+Windows, macOS, or Linux. The site has the installers, the controls, and what to do about
+the security warnings.
+
 *(From the original README)*
 
 # Kobo Deluxe
