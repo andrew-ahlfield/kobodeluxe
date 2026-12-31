@@ -1,0 +1,3 @@
+#!/bin/sh
+# The website is built from site/. Refuse to push a docs/ that is out of date.
+exec python3 "$(git rev-parse --show-toplevel)/site/build.py" --check
