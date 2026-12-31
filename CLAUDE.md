@@ -56,16 +56,31 @@ a few words>`.
 ## The website
 
 `docs/` is https://andrew-ahlfield.github.io/kobodeluxe/, served by GitHub
-Pages from `master`: pushing there publishes it. Plain files, no build. The
-Pages setting itself is declared in OpenTofu, in `iac-exagrow`.
+Pages from `master`: pushing there publishes it. The Pages setting itself is
+declared in OpenTofu, in `iac-exagrow`.
 
-**After publishing a release, update the site.** The version, file size and
-download link of each platform are in `docs/index.html` (the cards, and
-`softwareVersion` in the structured data) and `docs/index.md`; copy
-`index.md` over `llms.txt`. The cards are separate because the platforms can
-be on different versions: the Mac card stays on 0.6.0 until a later disk
-image is released. `docs/play.mp4` is the real game, recorded at Classic,
-stage 1, and steered by a script.
+**Edit `site/`, never `docs/index.html`, `docs/index.md` or `docs/llms.txt`.**
+Those three are written by `python3 site/build.py`. The line that describes
+the game, and each platform's version, file and size, are in
+`site/facts.json` and nowhere else; the page, its search and link-preview
+descriptions, its structured data and the text version all take them from
+there. Commit `site/` and `docs/` together. The pre-push hook refuses a stale
+`docs/`; turn it on once per clone with `git config core.hooksPath .githooks`.
+Prose that is not in `facts.json` (controls, skill levels, history) is in both
+`site/index.html` and `site/index.md`: change both.
+
+**After publishing a release**, update `site/facts.json` and build. The
+platforms can be on different versions: the Mac stays on 0.6.0 until a later
+disk image is released, and its card says so.
+
+**After changing the line or the version**, change the two copies this repo
+cannot reach: the entry in `exagrow-studios-website`
+(`src/data/products.ts`) and the repo description in `iac-exagrow`
+(`github/repositories.tf`). `npm run check:projects` in the Studios repo says
+whether all of them agree.
+
+`docs/play.mp4` is the real game, recorded at Classic, stage 1, and steered by
+a script.
 
 ## Building the macOS release
 
