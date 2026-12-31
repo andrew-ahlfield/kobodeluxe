@@ -79,6 +79,9 @@ cannot reach: the entry in `exagrow-studios-website`
 (`github/repositories.tf`). `npm run check:projects` in the Studios repo says
 whether all of them agree.
 
+`docs/google702686ece97170a5.html` proves to Google Search Console who owns the
+site. Leave it there: Google rechecks it, and deleting it ends the access.
+
 `docs/play.mp4` is the real game, recorded at Classic, stage 1, and steered by
 a script.
 
